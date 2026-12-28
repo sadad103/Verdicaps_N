@@ -1,0 +1,20 @@
+
+services:
+  influxdb:
+    image: influxdb:2.7
+    container_name: verdicaps-influxdb
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5050:8086"
+    volumes:
+      - influxdb_data:/var/lib/influxdb2
+    environment:
+      DOCKER_INFLUXDB_INIT_MODE: setup
+      DOCKER_INFLUXDB_INIT_USERNAME: VerdiCaps
+      DOCKER_INFLUXDB_INIT_PASSWORD: VerdicapsGoGo123
+      DOCKER_INFLUXDB_INIT_ORG: verdicaps
+      DOCKER_INFLUXDB_INIT_BUCKET: monitoring
+      DOCKER_INFLUXDB_INIT_ADMIN_TOKEN: GantiTokenRahasiaPanjang123456789
+
+volumes:
+  influxdb_data:

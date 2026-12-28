@@ -1,0 +1,5 @@
+xiaomi:
+  "6527681865": V1:9d2wTZnSKA8D7PcQtwbCZOjSrreFRkZ6BVJHjC4+7moyVquEh6q6AhARjv8RJusD7b4LyZFa5hc1YzGOj5MIYwnpKmxeH/cFelf4CzUhTpCd3Py2IoYvOAVmJdZ0VCQZ7BmgDf6/3Ez0UbiU1iT4unsWBiBBjcwixKHNTJ4vlUw+OHOJwVMGGzkQV9csKxtZlsN1LMjdVpw8TZNMmdPYu/pKmHgkNtwuOird39JkYq6JTx3W9f7vmekN7kwSWApszVhILWTllf2h8g1lRaMAAHqPwZEZadCu4zr1djtaW/E=
+
+streams:
+  verdicaps: "xiaomi://6527681865:sg@10.56.220.212?did=1148990933&model=mxiang.camera.c301"
