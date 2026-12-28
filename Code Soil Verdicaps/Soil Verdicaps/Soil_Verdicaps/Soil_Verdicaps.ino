@@ -18,8 +18,8 @@ const unsigned long INTERVAL_KIRIM = 1000;
 // =================================
 // KONFIGURASI WIFI
 // =================================
-const char* WIFI_SSID = "POCO X6 5G";
-const char* WIFI_PASSWORD = "lilis123";
+const char* WIFI_SSID = "Verdicaps";
+const char* WIFI_PASSWORD = "Verdicaps_103";
 
 // Ganti dengan IP laptop yang menjalankan Flask
 const char* SERVER_URL = "http://10.56.220.226:5000/api/soil";
